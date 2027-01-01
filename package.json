@@ -12,7 +12,7 @@
 	},
 	"dependencies": {
 		"@astrojs/cloudflare": "^14.1.0",
-		"@astrojs/react": "^5.0.0",
+		"@astrojs/react": "^7.1.11",
     "@emdash-cms/cloudflare": "^0.25.1",
     "@emdash-cms/plugin-forms": "^0.2.0",
     "@emdash-cms/plugin-webhook-notifier": "^0.2.0",
